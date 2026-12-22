@@ -1,0 +1,211 @@
+{
+  "schema": "connectome.trust_audit.cve_reintro.v1",
+  "ok": true,
+  "passed": true,
+  "verdict": "PASS_ALL_BUGS_CAUGHT",
+  "repo_root": ".",
+  "total_cases": 12,
+  "passed_cases": 12,
+  "failed_cases": 0,
+  "live_repo_unchanged": true,
+  "cases": [
+    {
+      "case_id": "VT01",
+      "category": "Historical",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "duration_sec": 2.489,
+      "matched_tokens": [
+        "WITNESS_VT01_WASM_INSTANCE_FS_BYPASS"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_VT01_WASM_INSTANCE_FS_BYPASS']",
+      "stdout_tail": "",
+      "stderr_tail": "WITNESS_VT01_WASM_INSTANCE_FS_BYPASS: isServerAccessDeniedForTransform returned false for <TempDir>/outside/secret.txt?vite-wasm-instance"
+    },
+    {
+      "case_id": "VT02",
+      "category": "Historical",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "duration_sec": 2.486,
+      "matched_tokens": [
+        "WITNESS_VT02_QUERY_STRIP_FS_DENY_BYPASS"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_VT02_QUERY_STRIP_FS_DENY_BYPASS']",
+      "stdout_tail": "",
+      "stderr_tail": "WITNESS_VT02_QUERY_STRIP_FS_DENY_BYPASS: isServerAccessDeniedForTransform bypassed on query-qualified denied file <TempDir>/app/.env?raw | ERR_DENIED_ID catch handler failed to return 403 (status=200, err=Error: Unexpected access result for id <TempDir>/app/.env?raw)"
+    },
+    {
+      "case_id": "VT03",
+      "category": "Historical",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "duration_sec": 2.486,
+      "matched_tokens": [
+        "WITNESS_VT03_SVG_RELATIVE_FS_BYPASS"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_VT03_SVG_RELATIVE_FS_BYPASS']",
+      "stdout_tail": "",
+      "stderr_tail": "WITNESS_VT03_SVG_RELATIVE_FS_BYPASS: isServerAccessDeniedForTransform failed to deny outside .svg path <TempDir>/outside/secret.svg"
+    },
+    {
+      "case_id": "VT04",
+      "category": "Historical",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "duration_sec": 2.613,
+      "matched_tokens": [
+        "WITNESS_VT04_SAFE_MODULE_PATHS_RAW_URL"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_VT04_SAFE_MODULE_PATHS_RAW_URL']",
+      "stdout_tail": "",
+      "stderr_tail": "WITNESS_VT04_SAFE_MODULE_PATHS_RAW_URL: safeModulePaths polluted with raw URL '/etc/secret.js' (entries=[\"/etc/secret.js\"])"
+    },
+    {
+      "case_id": "VT05",
+      "category": "Historical",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "duration_sec": 2.474,
+      "matched_tokens": [
+        "WITNESS_VT05_WINDOWS_ALTERNATE_PATH_BYPASS"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_VT05_WINDOWS_ALTERNATE_PATH_BYPASS']",
+      "stdout_tail": "",
+      "stderr_tail": "WITNESS_VT05_WINDOWS_ALTERNATE_PATH_BYPASS: Windows alternate path allowed (short83=true, ntfsAds=true)"
+    },
+    {
+      "case_id": "VT06",
+      "category": "Historical",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "duration_sec": 2.531,
+      "matched_tokens": [
+        "WITNESS_VT06_TRAILING_SLASH_FS_DENY_BYPASS"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_VT06_TRAILING_SLASH_FS_DENY_BYPASS']",
+      "stdout_tail": "",
+      "stderr_tail": "WITNESS_VT06_TRAILING_SLASH_FS_DENY_BYPASS: Trailing separator bypassed server.fs.deny (posix=true, backslash=allowed, fwdSlash=true)"
+    },
+    {
+      "case_id": "VT07",
+      "category": "Historical",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "duration_sec": 2.536,
+      "matched_tokens": [
+        "WITNESS_VT07_HTML_FS_STRICT_BYPASS"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_VT07_HTML_FS_STRICT_BYPASS']",
+      "stdout_tail": "",
+      "stderr_tail": "WITNESS_VT07_HTML_FS_STRICT_BYPASS: Dev indexHtmlMiddleware failed to block outside .html (status=200) | Preview indexHtmlMiddleware served HTML outside distDir (status=200)"
+    },
+    {
+      "case_id": "VT08",
+      "category": "Historical",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "duration_sec": 2.517,
+      "matched_tokens": [
+        "WITNESS_VT08_STATIC_SIRV_FS_BYPASS"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_VT08_STATIC_SIRV_FS_BYPASS']",
+      "stdout_tail": "",
+      "stderr_tail": "WITNESS_VT08_STATIC_SIRV_FS_BYPASS: sirv static serving bypassed server.fs.deny on '/.env/.' (status=200, next=false)"
+    },
+    {
+      "case_id": "VT09",
+      "category": "Historical",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "duration_sec": 2.498,
+      "matched_tokens": [
+        "WITNESS_VT09_WS_ENV_TRANSPORT_FS_BYPASS"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_VT09_WS_ENV_TRANSPORT_FS_BYPASS']",
+      "stdout_tail": "",
+      "stderr_tail": "WITNESS_VT09_WS_ENV_TRANSPORT_FS_BYPASS: Client DevEnvironment did not reject fetchModule when disableFetchModule=true | DevEnvironment._skipFsCheck was true on WebSocketServer transport | WebSocket-backed server DevEnvironment read outside file <TempDir>/outside/secret.js"
+    },
+    {
+      "case_id": "VT10",
+      "category": "Historical",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "duration_sec": 2.5,
+      "matched_tokens": [
+        "WITNESS_VT10_SOURCEMAP_PATH_TRAVERSAL"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_VT10_SOURCEMAP_PATH_TRAVERSAL']",
+      "stdout_tail": "",
+      "stderr_tail": "WITNESS_VT10_SOURCEMAP_PATH_TRAVERSAL: Optimized-deps .map handler served file outside cache dir (status=200) | injectSourcesContent leaked file outside node_modules package boundary | extractSourcemapFromFile read map file outside node_modules package boundary"
+    },
+    {
+      "case_id": "VT11",
+      "category": "Historical",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "duration_sec": 2.496,
+      "matched_tokens": [
+        "WITNESS_VT11_HASH_REQUEST_TARGET_BYPASS"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_VT11_HASH_REQUEST_TARGET_BYPASS']",
+      "stdout_tail": "",
+      "stderr_tail": "WITNESS_VT11_HASH_REQUEST_TARGET_BYPASS: rejectInvalidRequestMiddleware failed to reject '#' request-target with 400 (next=true, status=200)"
+    },
+    {
+      "case_id": "VT12",
+      "category": "Historical",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "duration_sec": 2.503,
+      "matched_tokens": [
+        "WITNESS_VT12_HOST_CORS_HMR_TOKEN_BYPASS"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_VT12_HOST_CORS_HMR_TOKEN_BYPASS']",
+      "stdout_tail": "",
+      "stderr_tail": "WITNESS_VT12_HOST_CORS_HMR_TOKEN_BYPASS: hostValidationMiddleware allowed untrusted Host header (next=true, status=200) | Default server.cors permitted untrusted Origin with ACAO=* | HMR WebSocket accepted browser connection with wrong token | HMR WebSocket accepted connection with disallowed Host header"
+    }
+  ],
+  "generated_utc": "2026-12-22T01:42:15Z",
+  "gpu_vram_mib": 0,
+  "read_only": true,
+  "receipt_written": false,
+  "receipt_path": null,
+  "write_blocked_reason": null
+}

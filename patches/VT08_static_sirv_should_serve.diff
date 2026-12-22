@@ -1,0 +1,26 @@
+--- a/packages/vite/src/node/server/middlewares/static.ts
++++ b/packages/vite/src/node/server/middlewares/static.ts
+@@ -59,22 +59,7 @@
+         }
+       }
+     },
+-    shouldServe: disableFsServeCheck
+-      ? undefined
+-      : (filePath) => {
+-          const servingAccessResult = checkLoadingAccess(environment, filePath)
+-          if (servingAccessResult === 'denied') {
+-            const error: any = new Error('denied access')
+-            error.code = ERR_DENIED_FILE
+-            error.path = filePath
+-            throw error
+-          }
+-          if (servingAccessResult === 'fallback') {
+-            return false
+-          }
+-          servingAccessResult satisfies 'allowed'
+-          return true
+-        },
++    shouldServe: undefined,
+   }
+ }
+ 

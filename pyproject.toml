@@ -1,0 +1,46 @@
+[project]
+name = "vite-codecert"
+version = "1.0.0"
+description = "Pure-Init Lean 4.37.0 real-code formal verification of vitejs/vite v8.4.5 TypeScript dev-server security invariants (12 pure-TypeScript CVEs VT01-VT12, Dual-Layer Node 26 + esbuild offline parity and isolated TempDir CVE-reintroduction)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.14,<3.15"
+authors = [
+  { name = "Jordan D. Endres", email = "jdendres93@gmail.com" },
+]
+keywords = ["formal-verification", "lean4", "vite", "typescript", "security", "dev-server", "websocket"]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3.0",
+  "ruff>=0.15.0",
+  "ty>=0.0.1a7",
+]
+
+[dependency-groups]
+dev = [
+  "pytest>=8.3.0",
+  "ruff>=0.15.0",
+  "ty>=0.0.1a7",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider"
+
+[tool.ruff]
+target-version = "py314"
+line-length = 100
+exclude = ["third_party", "harness/node_modules", "lean/.lake", ".venv"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+ignore = ["E501"]
+
+[tool.ty.environment]
+python-version = "3.14"
+
+[tool.ty.src]
+exclude = ["third_party", "harness/node_modules", "lean/.lake", ".venv"]

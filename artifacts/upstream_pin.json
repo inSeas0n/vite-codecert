@@ -1,0 +1,27 @@
+{
+  "schema": "upstream_pin/v1",
+  "upstream_repo": "https://github.com/vitejs/vite",
+  "tag": "v8.4.5",
+  "version": "8.4.5",
+  "commit_sha": "1fe551f1c791a0495f9a32ad041f88d9a4680203",
+  "license": "MIT",
+  "runtime_driver": "native-windows-node-26.14-esbuild",
+  "pinned_files_count": 14,
+  "digest_normalization": "LF",
+  "file_sha256": {
+    "packages/vite/src/node/plugins/importAnalysis.ts": "7ba9041794fa67cdcfb1c9d3faaf3cdaea50409f5385e94dc8a6b21ce72d76c5",
+    "packages/vite/src/node/server/environment.ts": "63f650a25a2e01e723f426ab2aedc2f8f641d6bd0d061c5d8eae8ea7d3677095",
+    "packages/vite/src/node/server/index.ts": "a376cf0b34bfff2e6b9dba15ede1e92aa9404b43d697437b262468eeeb037675",
+    "packages/vite/src/node/server/middlewares/hostCheck.ts": "b74d7850d15bea831e899cbf26cbcd87303da1e8bf05bb3903f276b918355492",
+    "packages/vite/src/node/server/middlewares/indexHtml.ts": "b00928b0a5b234940bf0a0854a68c8609a3c3f88217d4a476a3bec2e7301852d",
+    "packages/vite/src/node/server/middlewares/rejectInvalidRequest.ts": "22f84881d9d8a0926ea1dda5f53977f134d4c2ce3901284174c28ed313a9cf58",
+    "packages/vite/src/node/server/middlewares/static.ts": "c33f0525c42558a9d8c6e71f0d922805bd677579cd11d5f65fc6509250e94a2f",
+    "packages/vite/src/node/server/middlewares/transform.ts": "651d06bf609a3b685fe62b13e7b24eec7047ffa2b244bbe92cb560e016bca448",
+    "packages/vite/src/node/server/sourcemap.ts": "db3060f86a7e534bf00fa966aa1eab3011a6339e0a026e3356e86a97780a1f21",
+    "packages/vite/src/node/server/transformRequest.ts": "2a93165b40744cfbdb93b1f1a3031afd7928d99e9f46cdc9414b2d99f78a2ab8",
+    "packages/vite/src/node/server/ws.ts": "66031ab5d413b1a3c72564e1424ee727a6d8d92335efd09035d68a5187f146b6",
+    "packages/vite/package.json": "b410e1c792cf8c6bb8ee1e471e7a36793f0b51ac6018480baa17c49b75424246",
+    "patches/sirv@3.0.2.patch": "bdff24dcf974e66c415307615e28db5fdf44c1b4aba389e84b0e094350655330",
+    ".github/SECURITY.md": "523eea3eb1b8e54123493a2b1ac09cecfcefd2fe9c4bc6855322d9f49c265f85"
+  }
+}

@@ -1,0 +1,56 @@
+--- a/packages/vite/src/node/server/middlewares/transform.ts
++++ b/packages/vite/src/node/server/middlewares/transform.ts
+@@ -180,10 +180,6 @@
+             withoutQuery,
+             server.config.root,
+           )
+-          // url may contain relative path that may resolve outside of the optimized deps directory
+-          if (!depsOptimizer.isOptimizedDepFile(sourcemapPath)) {
+-            return next()
+-          }
+           try {
+             const map = JSON.parse(
+               await fsp.readFile(sourcemapPath, 'utf-8'),
+--- a/packages/vite/src/node/server/sourcemap.ts
++++ b/packages/vite/src/node/server/sourcemap.ts
+@@ -99,22 +99,6 @@
+           if (sourceRoot) {
+             resolvedSourcePath = path.resolve(sourceRoot, resolvedSourcePath)
+           }
+-          // Block path traversal outside the package boundary for node_modules
+-          // A malicious package may point to a sensitive file
+-          if (packageRoot) {
+-            const resolvedSourcePathNormalized = normalizePath(
+-              path.resolve(resolvedSourcePath),
+-            )
+-            if (!isParentDirectory(packageRoot, resolvedSourcePathNormalized)) {
+-              sourcesContent[index] = null
+-              logger.warnOnce(
+-                colors.yellow(
+-                  `Sourcemap for ${JSON.stringify(file)} points to a source file outside its package: ${JSON.stringify(resolvedSourcePathNormalized)}`,
+-                ),
+-              )
+-              return
+-            }
+-          }
+           sourcesContent[index] = await fsp
+             .readFile(resolvedSourcePath, 'utf-8')
+             .catch(() => {
+@@ -247,17 +231,6 @@
+   const packageRoot = getNodeModulesPackageRoot(originalFileName)
+   return (filename: string) => {
+     const resolvedPath = path.resolve(path.dirname(originalFileName), filename)
+-    if (
+-      packageRoot &&
+-      !isParentDirectory(packageRoot, normalizePath(resolvedPath))
+-    ) {
+-      logger.warnOnce(
+-        colors.yellow(
+-          `Sourcemap in "${originalFileName}" references a map file outside its package: "${filename}"`,
+-        ),
+-      )
+-      return '{}'
+-    }
+     return fs.readFileSync(resolvedPath, 'utf-8')
+   }
+ }

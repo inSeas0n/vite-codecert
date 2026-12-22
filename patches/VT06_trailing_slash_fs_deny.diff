@@ -1,0 +1,16 @@
+--- a/packages/vite/src/node/server/middlewares/static.ts
++++ b/packages/vite/src/node/server/middlewares/static.ts
+@@ -343,12 +343,7 @@
+     return false
+   }
+ 
+-  // NOTE: `fs.readFile('/foo.png/')` tries to load `'/foo.png'`
+-  // so we should check the path without trailing slash
+-  const filePathWithoutTrailingSlash = filePath.endsWith('/')
+-    ? filePath.slice(0, -1)
+-    : filePath
+-  if (environmentConfig.fsDenyGlob(filePathWithoutTrailingSlash)) return false
++  if (environmentConfig.fsDenyGlob(filePath)) return false
+ 
+   if (environmentConfig.safeModulePaths.has(filePath)) return true
+ 

@@ -1,0 +1,107 @@
+{
+  "schema": "vite_codecert_live_audit/v1",
+  "ok": true,
+  "status": "CLEAR_PUBLIC_PATCHED_UPSTREAM",
+  "auto_embargo_latched": false,
+  "unpatched_live_vulns": 0,
+  "unpatched_defects_found": 0,
+  "upstream_repo": "https://github.com/vitejs/vite",
+  "upstream_tag": "v8.4.5",
+  "upstream_commit": "1fe551f1c791a0495f9a32ad041f88d9a4680203",
+  "upstream_head_matches_pin": true,
+  "pin_mismatches": [],
+  "security_policy_honored": true,
+  "audited_core_files": [
+    "packages/vite/src/node/plugins/importAnalysis.ts",
+    "packages/vite/src/node/server/environment.ts",
+    "packages/vite/src/node/server/index.ts",
+    "packages/vite/src/node/server/middlewares/hostCheck.ts",
+    "packages/vite/src/node/server/middlewares/indexHtml.ts",
+    "packages/vite/src/node/server/middlewares/rejectInvalidRequest.ts",
+    "packages/vite/src/node/server/middlewares/static.ts",
+    "packages/vite/src/node/server/middlewares/transform.ts",
+    "packages/vite/src/node/server/sourcemap.ts",
+    "packages/vite/src/node/server/transformRequest.ts",
+    "packages/vite/src/node/server/ws.ts"
+  ],
+  "companion_pinned_files": [
+    "packages/vite/package.json",
+    "patches/sirv@3.0.2.patch",
+    ".github/SECURITY.md"
+  ],
+  "excluded_per_security_policy": [
+    ".github/SECURITY.md Trusted: vite.config.*, CLI flags, plugins, and transitive dependencies",
+    ".github/SECURITY.md Trusted: project source files, assets, and node_modules",
+    ".github/SECURITY.md Trusted: developer-configured outbound server.proxy targets",
+    ".github/SECURITY.md Out-of-Scope: dev/preview server availability issues and file-existence disclosure",
+    "Third-party dependency-bump advisories (Rolldown, upstream sirv, launch-editor)"
+  ],
+  "offline_only": true,
+  "live_network_probes": 0,
+  "ghsa_patched_verified": true,
+  "historical_guards_checked": 12,
+  "historical_guards_present": 12,
+  "guard_results": [
+    {
+      "id": "VT01",
+      "advisory_id": "CVE-2026-112947",
+      "guard_present": true
+    },
+    {
+      "id": "VT02",
+      "advisory_id": "CVE-2026-39364",
+      "guard_present": true
+    },
+    {
+      "id": "VT03",
+      "advisory_id": "CVE-2025-31486",
+      "guard_present": true
+    },
+    {
+      "id": "VT04",
+      "advisory_id": "CVE-2026-112946",
+      "guard_present": true
+    },
+    {
+      "id": "VT05",
+      "advisory_id": "CVE-2026-53571",
+      "guard_present": true
+    },
+    {
+      "id": "VT06",
+      "advisory_id": "CVE-2025-62522",
+      "guard_present": true
+    },
+    {
+      "id": "VT07",
+      "advisory_id": "CVE-2025-58752",
+      "guard_present": true
+    },
+    {
+      "id": "VT08",
+      "advisory_id": "CVE-2025-46565",
+      "guard_present": true
+    },
+    {
+      "id": "VT09",
+      "advisory_id": "CVE-2026-39363",
+      "guard_present": true
+    },
+    {
+      "id": "VT10",
+      "advisory_id": "CVE-2026-39365",
+      "guard_present": true
+    },
+    {
+      "id": "VT11",
+      "advisory_id": "CVE-2025-32395",
+      "guard_present": true
+    },
+    {
+      "id": "VT12",
+      "advisory_id": "CVE-2025-24010",
+      "guard_present": true
+    }
+  ],
+  "findings": []
+}

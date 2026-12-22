@@ -1,0 +1,64 @@
+{
+  "ok": true,
+  "lean_check_level": "KERNEL_PARANOID",
+  "paranoid": true,
+  "palomar_ready": true,
+  "check_ux": true,
+  "kernels_passed": [
+    "con-leche",
+    "con-ron",
+    "lean-kernel-challenge",
+    "leanchecker-paranoid",
+    "nanoda_bin"
+  ],
+  "kernels_skipped": [
+    "lean4lean:incompatible_olean_header_v4.37.0"
+  ],
+  "include_staging": true,
+  "online": false,
+  "duration_ms": 2657,
+  "total_repos": 1,
+  "failed_repos": 0,
+  "repos": [
+    {
+      "repo": "vite-codecert",
+      "staging": true,
+      "repo_verified": true,
+      "doi_synced": true,
+      "sha256_policy": "full",
+      "sha256_verified": true,
+      "sha256_count": 124,
+      "sha256_written": true,
+      "ux_checked": true,
+      "ux_clean": true,
+      "readme_bytes": 7532,
+      "readme_badges": 6,
+      "readme_max_para_words": 59,
+      "llms_txt_bytes": 2437,
+      "lean_lexical_clean": true,
+      "lean_total_files": 64,
+      "lean_pos_files": 52,
+      "lean_neg_files": 12,
+      "lean_pos_theorems": 195,
+      "comparator_hash": "22e547993db4a6cc400fefa6f8840988dfee341200431367211186b25fe6ede3",
+      "kernels_passed": [
+        "con-leche",
+        "con-ron",
+        "lean-kernel-challenge",
+        "leanchecker-paranoid",
+        "nanoda_bin"
+      ],
+      "kernels_skipped": [
+        "lean4lean:incompatible_olean_header_v4.37.0"
+      ],
+      "paranoid_checked_files": 1,
+      "paranoid_theorems_checked": 25,
+      "palomar_ready": true,
+      "tex_files": 0,
+      "tex_thm_envs": 0,
+      "version": "1.0.0",
+      "violations": []
+    }
+  ],
+  "site_violations": []
+}

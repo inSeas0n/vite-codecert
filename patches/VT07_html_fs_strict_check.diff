@@ -1,0 +1,28 @@
+--- a/packages/vite/src/node/server/middlewares/indexHtml.ts
++++ b/packages/vite/src/node/server/middlewares/indexHtml.ts
+@@ -533,25 +533,6 @@
+         )
+       }
+ 
+-      if (isDev) {
+-        const servingAccessResult = checkLoadingAccess(
+-          server.environments.client,
+-          filePath,
+-        )
+-        if (servingAccessResult === 'denied') {
+-          return respondWithAccessDenied(filePath, server, res)
+-        }
+-        if (servingAccessResult === 'fallback') {
+-          return next()
+-        }
+-        servingAccessResult satisfies 'allowed'
+-      } else {
+-        // `server.fs` options does not apply to the preview server.
+-        // But we should disallow serving files outside the output directory.
+-        if (!isParentDirectory(root, filePath)) {
+-          return next()
+-        }
+-      }
+ 
+       if (fs.existsSync(filePath)) {
+         const headers = isDev

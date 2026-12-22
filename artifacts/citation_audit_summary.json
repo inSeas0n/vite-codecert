@@ -1,0 +1,72 @@
+{
+  "schema": "citation_audit_summary/v1",
+  "manuscript": "docs/REPORT.md",
+  "status": "verified",
+  "verified": true,
+  "fabricated": 0,
+  "unresolved": 0,
+  "total_references": 7,
+  "verified_references": 7,
+  "fabricated_count": 0,
+  "unresolved_count": 0,
+  "needs_web_search": 0,
+  "verdicts": {
+    "CORRECT": 7,
+    "MINOR_INCONSISTENCY": 0,
+    "MAJOR_INCONSISTENCY": 0,
+    "SKIPPED": 0
+  },
+  "parse_model": "inherit",
+  "compare_model": "inherit",
+  "references": [
+    {
+      "ref_id": "ref-1",
+      "title": "HTTP Semantics",
+      "doi": "10.17487/rfc9110",
+      "openalex_id": "W4281737183",
+      "status": "CORRECT"
+    },
+    {
+      "ref_id": "ref-2",
+      "title": "HTTP/1.1",
+      "doi": "10.17487/rfc9112",
+      "openalex_id": "W4286296264",
+      "status": "CORRECT"
+    },
+    {
+      "ref_id": "ref-3",
+      "title": "HTTP/2",
+      "doi": "10.17487/rfc9113",
+      "openalex_id": "W4286297387",
+      "status": "CORRECT"
+    },
+    {
+      "ref_id": "ref-4",
+      "title": "The WebSocket Protocol",
+      "doi": "10.17487/rfc6455",
+      "openalex_id": "W2182238969",
+      "status": "CORRECT"
+    },
+    {
+      "ref_id": "ref-5",
+      "title": "Uniform Resource Identifier (URI): Generic Syntax",
+      "doi": "10.17487/rfc3986",
+      "openalex_id": "W4254697110",
+      "status": "CORRECT"
+    },
+    {
+      "ref_id": "ref-6",
+      "title": "The Lean 4 Theorem Prover and Programming Language",
+      "doi": "10.1007/978-3-030-79876-5_37",
+      "openalex_id": "W3178506813",
+      "status": "CORRECT"
+    },
+    {
+      "ref_id": "ref-7",
+      "title": "The Web Origin Concept",
+      "doi": "10.17487/rfc6454",
+      "openalex_id": "W2255369088",
+      "status": "CORRECT"
+    }
+  ]
+}

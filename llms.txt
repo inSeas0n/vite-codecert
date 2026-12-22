@@ -1,0 +1,17 @@
+# ViteCodeCert (`vitejs/vite v8.4.5`)
+
+> Pure-Init Lean 4.37.0 real-code verification of `vitejs/vite v8.4.5` (`1fe551f1c791a0495f9a32ad041f88d9a4680203`, MIT). Independent research by Jordan D. Endres (ORCID `0009-0007-1081-324X`, `https://jordanendres.com`); not affiliated with Google LLC, Google DeepMind, Alphabet Inc., VoidZero Inc., the Vite project, or Springer Nature.
+
+## Headline Verification Metrics
+- **CVEs Certified**: `12/12` pure-TypeScript 2025-2026 CVEs (`VT01`-`VT12`) across 4 pillars: Transform/Query/WASM/SVG (`VT01`-`VT03`), FS/Windows/Static-HTML (`VT04`-`VT08`), WS Environment & Sourcemap (`VT09`-`VT10`), HTTP `#`/Host/CORS/HMR Token (`VT11`-`VT12`).
+- **Lean 4.37.0 Proof Tower** (`lean/`): Pure-`Init` (`0` Mathlib), `65` project-owned public theorems (`67` incl. private; `195` combined incl. vendored canon), `65/65` `VerifyAxioms.lean` & `25/25` Palomar `Challenge.lean` zero-axiom pins `[]`, `12/12` kernel-failing `lean/neg/neg_*.lean`, `5/5` Palomar kernels (`KERNEL_PARANOID`), adopting `ConstellationCore v1.1.0` (`ByteSec` + `Protocol`, DOI `10.5281/zenodo.25484247`).
+- **Offline Node 26 + `esbuild` Parity & Reintro**: `144/144` golden vectors (`Pearson r = 1.0`, `121` bundled live Vite `.ts` files), `12/12` `PASS_BUG_CAUGHT` isolated `TempDir` reverse patches (`live_repo_unchanged: true`), `7/7` hard-negative self-tests.
+- **Anti-Goodhart Dual TCB**: Tier-1 `103 / 5,466` project-owned LOC (`1.88% <= 5.0%`, excluding `2,036` code / `2,466` raw LOC vendored canon; `7,502` full 5-strata; `0`-LOC Lean+Python delta vs. `rc trust-audit boundary`).
+- **Exports & Audit**: `artifacts/hf_bug_injection_export.json` (`12` v1.4 rows, `language="typescript"`, `domain="typescript_dev_server"`), `artifacts/codecert_bench_seeds.json` (`4` disjoint Harbor 1.3 seeds `TS1`-`TS4`), `artifacts/live_audit_report.json` (`CLEAR_PUBLIC_PATCHED_UPSTREAM`, `0` unpatched defects).
+
+## Key Files
+- `lean/ViteCodeCert/Spec/SecuritySpec.lean` & `Proofs/MasterSoundness.lean`: Tier-1 spec (`103` LOC) & master proof.
+- `lean/Challenge.lean` & `comparator.json`: Palomar 5-kernel bundle.
+- `harness/{loader,vite_mocks,test_parity,run_witness}.ts`: Origin-locked Node 26 + `esbuild` harness.
+- `scripts/{trust_audit,run_ts_witness,audit_live_vite}.py`: Dual-TCB, `TempDir` CVE-reintro, `7/7` self-test & audit.
+- `docs/TRUSTED_BASE.md`, `docs/REPORT.md`, `SECURITY.md`: Dual-TCB ledger, report & disclosure policy.

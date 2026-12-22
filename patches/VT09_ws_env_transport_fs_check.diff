@@ -1,0 +1,36 @@
+--- a/packages/vite/src/node/server/environment.ts
++++ b/packages/vite/src/node/server/environment.ts
+@@ -147,11 +147,7 @@
+     this._crawlEndFinder = setupOnCrawlEnd()
+ 
+     this._remoteRunnerOptions = context.remoteRunner ?? {}
+-    this._skipFsCheck = !!(
+-      context.transport &&
+-      !(isWebSocketServer in context.transport) &&
+-      context.transport.skipFsCheck
+-    )
++    this._skipFsCheck = options.consumer === 'server'
+ 
+     this.hot = context.transport
+       ? isWebSocketServer in context.transport
+@@ -161,9 +157,6 @@
+ 
+     this.hot.setInvokeHandler({
+       fetchModule: (id, importer, options) => {
+-        if (context.disableFetchModule) {
+-          throw new Error('fetchModule is disabled in this environment')
+-        }
+         return this.fetchModule(id, importer, options)
+       },
+       getBuiltins: async () => {
+--- a/packages/vite/src/node/server/transformRequest.ts
++++ b/packages/vite/src/node/server/transformRequest.ts
+@@ -275,7 +275,7 @@
+     // as string
+     // only try the fallback if access is allowed, skip for out of root url
+     // like /service-worker.js or /api/users
+-    if (options.skipFsCheck || isFileLoadingAllowed(config, slash(file))) {
++    if (environment.config.consumer === 'server' || isFileLoadingAllowed(config, slash(file))) {
+       try {
+         code = await fsp.readFile(file, 'utf-8')
+         debugLoad?.(`${timeFrom(loadStart)} [fs] ${prettyUrl}`)

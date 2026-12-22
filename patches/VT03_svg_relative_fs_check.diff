@@ -1,0 +1,10 @@
+--- a/packages/vite/src/node/server/middlewares/transform.ts
++++ b/packages/vite/src/node/server/middlewares/transform.ts
+@@ -76,7 +76,6 @@
+     rawRE.test(id) ||
+     urlRE.test(id) ||
+     inlineRE.test(id) ||
+-    svgRE.test(id) ||
+     wasmRE.test(id) ||
+     wasmInstanceRE.test(id)
+   ) {

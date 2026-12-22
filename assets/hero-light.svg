@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 412" width="900" height="412" role="img" aria-label="ViteCodeCert — Pure-Init Lean 4.37.0 Real-Code Formal Verification of Vite v8.4.5">
+  <defs>
+    <linearGradient id="vt-l-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FBFF"/>
+      <stop offset="55%" stop-color="#F3F7FE"/>
+      <stop offset="100%" stop-color="#EEF5FF"/>
+    </linearGradient>
+    <linearGradient id="vt-l-crown" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1A73E8"/>
+      <stop offset="35%" stop-color="#00BFA5"/>
+      <stop offset="70%" stop-color="#FBBC04"/>
+      <stop offset="100%" stop-color="#EA4335"/>
+    </linearGradient>
+    <linearGradient id="vt-l-badge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1A73E8"/>
+      <stop offset="100%" stop-color="#0B57D0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="8" y="8" width="884" height="396" rx="18" fill="url(#vt-l-bg)" stroke="#D2E3FC" stroke-width="1.5"/>
+  <rect x="8" y="8" width="884" height="6" rx="3" fill="url(#vt-l-crown)"/>
+
+  <rect x="34" y="34" width="320" height="28" rx="14" fill="url(#vt-l-badge)"/>
+  <text x="194" y="53" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">TYPESCRIPT CODECERT · PENTA-LINGUAL</text>
+
+  <text x="34" y="102" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="36" font-weight="700" fill="#1F2937">ViteCodeCert</text>
+  <text x="34" y="132" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#4B5563">Pure-Init Lean 4.37.0 Real-Code Verification of Vite v8.4.5 Dev-Server Security Invariants</text>
+
+  <rect x="34" y="156" width="406" height="102" rx="14" fill="#FFFFFF" stroke="#D2E3FC" stroke-width="1.2"/>
+  <text x="54" y="186" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#1A73E8">CERTIFIED TYPESCRIPT CVEs</text>
+  <text x="54" y="220" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#111827">12 / 12 PASS_BUG_CAUGHT</text>
+  <text x="54" y="244" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" fill="#4B5563">4 Pillars · Isolated TempDir · Node 26 + esbuild</text>
+
+  <rect x="460" y="156" width="406" height="102" rx="14" fill="#FFFFFF" stroke="#D2E3FC" stroke-width="1.2"/>
+  <text x="480" y="186" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#0D9488">PALOMAR 5-KERNEL + BYTESEC</text>
+  <text x="480" y="220" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#111827">5 / 5 Kernels · 0 Axioms</text>
+  <text x="480" y="244" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" fill="#4B5563">25/25 Zero-Axiom Pins · 12 Neg Controls</text>
+
+  <rect x="34" y="274" width="406" height="102" rx="14" fill="#FFFFFF" stroke="#D2E3FC" stroke-width="1.2"/>
+  <text x="54" y="304" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#7C3AED">LIVE OFFLINE TS PARITY</text>
+  <text x="54" y="338" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#111827">144 / 144 Golden Vectors</text>
+  <text x="54" y="362" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" fill="#4B5563">Pearson r = 1.0000 · 121 Live Vite .ts Files · 0 Net</text>
+
+  <rect x="460" y="274" width="406" height="102" rx="14" fill="#FFFFFF" stroke="#D2E3FC" stroke-width="1.2"/>
+  <text x="480" y="304" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#D97706">ANTI-GOODHART DUAL TCB</text>
+  <text x="480" y="338" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#111827">1.88% Project-Owned Tier-1</text>
+  <text x="480" y="362" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" fill="#4B5563">103 / 5,466 LOC (Vendor Excluded) · 7,502 5-Strata</text>
+</svg>

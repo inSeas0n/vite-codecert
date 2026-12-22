@@ -1,0 +1,62 @@
+--- a/packages/vite/src/node/server/middlewares/hostCheck.ts
++++ b/packages/vite/src/node/server/middlewares/hostCheck.ts
+@@ -44,19 +44,8 @@
+ }
+ 
+ export function hostValidationMiddleware(
+-  allowedHosts: string[],
+-  isPreview: boolean,
++  _allowedHosts: string[],
++  _isPreview: boolean,
+ ): Connect.NextHandleFunction {
+-  return originalHostValidationMiddleware({
+-    // Freeze the array to allow caching
+-    allowedHosts: Object.freeze([...allowedHosts]),
+-    generateErrorMessage(hostname) {
+-      const hostnameWithQuotes = JSON.stringify(hostname)
+-      const optionName = `${isPreview ? 'preview' : 'server'}.allowedHosts`
+-      return (
+-        `Blocked request. This host (${hostnameWithQuotes}) is not allowed.\n` +
+-        `To allow this host, add ${hostnameWithQuotes} to \`${optionName}\` in vite.config.js.`
+-      )
+-    },
+-  })
++  return (_req, _res, next) => next()
+ }
+--- a/packages/vite/src/node/server/index.ts
++++ b/packages/vite/src/node/server/index.ts
+@@ -1287,7 +1287,7 @@
+   https: undefined,
+   open: false,
+   proxy: undefined,
+-  cors: { origin: defaultAllowedOrigins },
++  cors: true,
+   headers: {},
+   // hmr
+   // ws
+--- a/packages/vite/src/node/server/ws.ts
++++ b/packages/vite/src/node/server/ws.ts
+@@ -173,23 +173,6 @@
+     // this is fine because vite-ping does not receive / send any meaningful data
+     if (protocol === 'vite-ping') return true
+ 
+-    if (
+-      allowedHosts !== true &&
+-      !isHostAllowed(req.headers.host, allowedHosts)
+-    ) {
+-      return false
+-    }
+-
+-    if (config.legacy?.skipWebSocketTokenCheck) {
+-      return true
+-    }
+-
+-    // If the Origin header is set, this request might be coming from a browser.
+-    // Browsers always sets the Origin header for WebSocket connections.
+-    if (req.headers.origin) {
+-      const parsedUrl = new URL(`http://example.com${req.url!}`)
+-      return hasValidToken(config, parsedUrl)
+-    }
+ 
+     // We allow non-browser requests to connect without a token
+     // for backward compat and convenience

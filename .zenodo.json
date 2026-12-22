@@ -1,0 +1,44 @@
+{
+  "title": "ViteCodeCert: Pure-Init Lean 4.37.0 Real-Code Formal Verification of Vite v8.4.5 TypeScript Dev-Server Security Invariants",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-21",
+  "license": "MIT",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Endres, Jordan D.",
+      "orcid": "0009-0007-1081-324X"
+    }
+  ],
+  "description": "Pure-Init Lean 4.37.0 real-code formal verification campaign certifying 12 verified 2025-2026 pure-TypeScript vitejs/vite v8.4.5 CVEs (VT01-VT12) across 4 dev-server security pillars (Transform/Query/WASM/SVG server.fs enforcement, FS canonicalization/Windows-path/static-HTML isolation, WebSocket environment-transport & sourcemap confinement, and HTTP request-target/Host DNS-rebinding/CORS/HMR-token isolation). Adopts ConstellationCoreSingle.lean v1.1.0 (1c7e19f886f8, DOI 10.5281/zenodo.25484247, ByteSec + Protocol) with 65 project-owned public Lean theorems (67 incl. private; 195 combined incl. vendored canon; 65/65 audited in VerifyAxioms.lean and 25/25 Palomar pins literally zero-axiom []; 0 Classical.choice, 0 Quot.sound, 0 propext, 0 sorryAx), 12 kernel-failing negative controls, 5/5 Palomar multi-kernel replay, 144/144 offline Node 26.14 + esbuild golden-vector parity (Pearson r = 1.0 across 121 bundled live Vite TypeScript files), 12/12 isolated TempDir CVE-reintroduction witnesses, and Anti-Goodhart Dual-TCB accounting (103 / 5,466 = 1.88% project-owned Tier-1; 7,502 full 5-strata LOC; 0-LOC Lean+Python delta vs rc trust-audit boundary). Independent research by Jordan D. Endres; not affiliated with Google LLC, Google DeepMind, Alphabet Inc., VoidZero Inc., the Vite project, or Springer Nature / Nature Portfolio.",
+  "keywords": [
+    "formal verification",
+    "Lean 4",
+    "Vite",
+    "TypeScript",
+    "dev server security",
+    "HTTP security",
+    "WebSocket security",
+    "CVE reintroduction",
+    "Palomar",
+    "trusted computing base"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/inSeas0n/vite-codecert",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.25484247",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://jordanendres.com",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}

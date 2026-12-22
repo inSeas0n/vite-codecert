@@ -1,0 +1,41 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "@type": "SoftwareSourceCode",
+  "name": "ViteCodeCert: Pure-Init Lean 4.37.0 Real-Code Formal Verification of Vite v8.4.5 TypeScript Dev-Server Security Invariants",
+  "version": "1.0.0",
+  "datePublished": "2026-12-21",
+  "dateModified": "2026-12-21",
+  "license": "https://spdx.org/licenses/MIT",
+  "codeRepository": "https://github.com/inSeas0n/vite-codecert",
+  "url": "https://jordanendres.com",
+  "programmingLanguage": [
+    "Lean 4",
+    "TypeScript",
+    "Python"
+  ],
+  "runtimePlatform": [
+    "Lean 4.37.0 (Pure-Init)",
+    "Node.js 26.14",
+    "CPython 3.14"
+  ],
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0007-1081-324X",
+      "givenName": "Jordan D.",
+      "familyName": "Endres",
+      "email": "jdendres93@gmail.com"
+    }
+  ],
+  "description": "Pure-Init Lean 4.37.0 real-code formal verification of vitejs/vite v8.4.5 TypeScript dev-server security invariants across 12 verified 2025-2026 pure-TypeScript CVEs, 144 offline Node 26 + esbuild golden vectors, 12/12 isolated TempDir CVE-reintroduction witnesses, and 5/5 Palomar kernel replay (1.88% project-owned Tier-1 TCB).",
+  "keywords": [
+    "formal-verification",
+    "lean4",
+    "vite",
+    "typescript",
+    "http",
+    "websocket",
+    "security",
+    "palomar"
+  ]
+}

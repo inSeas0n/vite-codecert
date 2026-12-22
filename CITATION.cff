@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use ViteCodeCert in academic or security verification work, please cite this artifact."
+type: software
+title: "ViteCodeCert: Pure-Init Lean 4.37.0 Real-Code Formal Verification of Vite v8.4.5 TypeScript Dev-Server Security Invariants"
+version: "1.0.0"
+date-released: "2026-12-21"
+license: MIT
+repository-code: "https://github.com/inSeas0n/vite-codecert"
+url: "https://jordanendres.com"
+authors:
+  - family-names: "Endres"
+    given-names: "Jordan D."
+    orcid: "https://orcid.org/0009-0007-1081-324X"
+    email: "jdendres93@gmail.com"
+keywords:
+  - "formal-verification"
+  - "lean4"
+  - "vite"
+  - "typescript"
+  - "dev-server-security"
+  - "http-security"
+  - "websocket-security"
+  - "cve-reintroduction"
+  - "palomar"
+abstract: >-
+  Pure-Init Lean 4.37.0 real-code formal verification campaign certifying 12 verified
+  2025-2026 pure-TypeScript vitejs/vite v8.4.5 CVEs (VT01-VT12) across 4 dev-server
+  security pillars, adopting ConstellationCore v1.1.0 (ByteSec and Protocol), bound via
+  Dual-Layer Native Windows Node 26.14 + esbuild offline parity (144 Lean-emitted golden
+  vectors, Pearson r = 1.0), 12/12 isolated TempDir CVE-reintroduction witnesses, 5/5
+  Palomar multi-kernel replay (25/25 zero-axiom pins; 65/65 project-owned public
+  theorems zero-axiom), and Anti-Goodhart Dual-TCB accounting (1.88% project-owned Tier-1).

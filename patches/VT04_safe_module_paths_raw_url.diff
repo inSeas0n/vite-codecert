@@ -1,0 +1,29 @@
+--- a/packages/vite/src/node/plugins/importAnalysis.ts
++++ b/packages/vite/src/node/plugins/importAnalysis.ts
+@@ -48,6 +48,7 @@
+ import type { TransformPluginContext } from '../server/pluginContainer'
+ import {
+   createDebugger,
++  fsPathFromUrl,
+   generateCodeFrame,
+   getFileStartIndex,
+   getHash,
+@@ -66,6 +67,7 @@
+   prettifyUrl,
+   removeImportQuery,
+   removeTimestampQuery,
++  stripBase,
+   stripBomTag,
+   timeFrom,
+   transformStableResult,
+@@ -601,9 +603,7 @@
+             const browserUrl = resolved
+               ? moduleUrlToBrowserUrl(moduleUrl, ssr ? '' : base)
+               : specifier
+-            if (id != null) {
+-              environment.safeModulePaths.addId(id)
+-            }
++            environment.safeModulePaths.add(fsPathFromUrl(stripBase(browserUrl, base)))
+ 
+             if (browserUrl !== specifier) {
+               let rewriteDone = false

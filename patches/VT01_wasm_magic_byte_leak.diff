@@ -1,0 +1,12 @@
+--- a/packages/vite/src/node/server/middlewares/transform.ts
++++ b/packages/vite/src/node/server/middlewares/transform.ts
+@@ -77,8 +77,7 @@
+     urlRE.test(id) ||
+     inlineRE.test(id) ||
+     svgRE.test(id) ||
+-    wasmRE.test(id) ||
+-    wasmInstanceRE.test(id)
++    wasmRE.test(id)
+   ) {
+     return (
+       checkLoadingAccess(environment, cleanUrl(id)) !== 'allowed' ||

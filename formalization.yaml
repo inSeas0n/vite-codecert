@@ -1,0 +1,109 @@
+version: "v0.4"
+
+project:
+  name: "vite-codecert"
+  title: "ViteCodeCert: Pure-Init Lean 4.37.0 Real-Code Formal Verification of Vite v8.4.5 TypeScript Dev-Server Security Invariants"
+  description: >-
+    Pure-Init Lean 4.37.0 real-code formal verification campaign certifying 12 verified
+    2025-2026 pure-TypeScript vitejs/vite v8.4.5 CVEs (VT01-VT12) across 4 dev-server
+    security pillars, adopting ConstellationCore v1.1.0 (ByteSec + Protocol), bound via
+    Dual-Layer Native Windows Node 26.14 + esbuild offline parity (144 Lean-emitted
+    golden vectors) and 12/12 isolated TempDir CVE-reintroduction witnesses.
+  authors:
+    - name: "Jordan D. Endres"
+      orcid: "0009-0007-1081-324X"
+  license: "MIT"
+  repository: "https://github.com/inSeas0n/vite-codecert"
+  lake_dir: "lean"
+
+classification:
+  domain: "typescript_dev_server"
+  language: "typescript"
+  target_software: "vitejs/vite@v8.4.5"
+  target_commit: "1fe551f1c791a0495f9a32ad041f88d9a4680203"
+  theorem_prover: "Lean 4"
+  lean_toolchain: "leanprover/lean4:v4.37.0"
+  mathlib_free: true
+  axiom_ceiling:
+    - "propext"
+
+sources:
+  - title: "vitejs/vite v8.4.5 Next Generation Frontend Tooling"
+    url: "https://github.com/vitejs/vite/tree/v8.4.5"
+    notes: "Pinned read-only at commit 1fe551f1c791a0495f9a32ad041f88d9a4680203 (MIT)."
+  - title: "RFC 9112: HTTP/1.1"
+    url: "https://www.rfc-editor.org/rfc/rfc9112"
+    notes: "Authoritative HTTP/1.1 request-target syntax disallowing '#' fragment delimiters (section 3.2)."
+  - title: "RFC 9113: HTTP/2"
+    url: "https://www.rfc-editor.org/rfc/rfc9113"
+    notes: "Authoritative HTTP/2 :path pseudo-header request-target requirements (section 8.3.1)."
+  - title: "RFC 6455: The WebSocket Protocol"
+    url: "https://www.rfc-editor.org/rfc/rfc6455"
+    notes: "Authoritative WebSocket upgrade handshake, Origin header, and subprotocol framing semantics."
+
+related_formalizations:
+  - name: "passive-quantum-memory (Palomar Challenge Convention)"
+    url: "https://github.com/pmhayden/passive-quantum-memory"
+    arxiv: "2611.21749"
+    relationship: "other"
+    notes: "Follows the Palomar multi-kernel Lean Challenge.lean and comparator.json verification convention."
+  - name: "constellation-core"
+    url: "https://github.com/inSeas0n/constellation-core"
+    relationship: "builds-on"
+    notes: "Vendors verbatim ConstellationCoreSingle.lean v1.1.0 (1c7e19f886f8, DOI 10.5281/zenodo.25484247, 2,466 LOC) for ByteSec and Protocol.TransSys/Reachable."
+
+automation:
+  lean_toolchain: "leanprover/lean4:v4.37.0"
+  lake_dir: "lean"
+  challenge_file: "lean/Challenge.lean"
+  comparator_file: "comparator.json"
+  golden_vectors_file: "artifacts/golden_vectors.json"
+  total_vectors: 144
+  verify_cmd: "cd lean && lake build && lake env lean -D warningAsError=true -D warn.sorry=true VerifyAxioms.lean"
+
+status:
+  sorry_count: 0
+  lean_pos_files: 52
+  lean_neg_files: 12
+  axioms_allowed:
+    - "propext"
+  main_results:
+    - declaration: "ViteCodeCert.Proofs.MasterSoundness.all_vite_security_invariants_sound"
+      file: "lean/ViteCodeCert/Proofs/MasterSoundness.lean"
+      description: "Master conjunction certifying all 12 pure-TypeScript vitejs/vite v8.4.5 security invariants (VT01-VT12)."
+    - declaration: "ViteCodeCert.Proofs.TransformQueryProofs.vt01_wasm_instance_fs_enforced"
+      file: "lean/ViteCodeCert/Proofs/TransformQueryProofs.lean"
+      description: "CVE-2026-112947: ?vite-wasm-instance enforces server.fs access control before reading first 4 magic bytes."
+    - declaration: "ViteCodeCert.Proofs.TransformQueryProofs.vt02_query_strip_fs_enforced"
+      file: "lean/ViteCodeCert/Proofs/TransformQueryProofs.lean"
+      description: "CVE-2026-39364: server.fs checks run after cleanUrl query stripping in both transform and ERR_DENIED_ID."
+    - declaration: "ViteCodeCert.Proofs.TransformQueryProofs.vt03_svg_relative_fs_enforced"
+      file: "lean/ViteCodeCert/Proofs/TransformQueryProofs.lean"
+      description: "CVE-2025-31486: .svg asset transform IDs enforce server.fs.deny/allow pre-load."
+    - declaration: "ViteCodeCert.Proofs.FsStaticWinProofs.vt04_safe_module_paths_canonical"
+      file: "lean/ViteCodeCert/Proofs/FsStaticWinProofs.lean"
+      description: "CVE-2026-112946: safeModulePaths records canonical resolved IDs rather than raw browser URLs."
+    - declaration: "ViteCodeCert.Proofs.FsStaticWinProofs.vt05_windows_alternate_paths_rejected"
+      file: "lean/ViteCodeCert/Proofs/FsStaticWinProofs.lean"
+      description: "CVE-2026-53571: Windows 8.3 short names and NTFS Alternate Data Stream colons are rejected under strict server.fs."
+    - declaration: "ViteCodeCert.Proofs.FsStaticWinProofs.vt06_trailing_slash_fs_deny_enforced"
+      file: "lean/ViteCodeCert/Proofs/FsStaticWinProofs.lean"
+      description: "CVE-2025-62522: Trailing / and normalized Windows backslash separators are stripped before server.fs.deny matching."
+    - declaration: "ViteCodeCert.Proofs.FsStaticWinProofs.vt07_html_fs_strict_enforced"
+      file: "lean/ViteCodeCert/Proofs/FsStaticWinProofs.lean"
+      description: "CVE-2025-58752: indexHtmlMiddleware enforces server.fs.strict in dev and distRoot confinement in preview."
+    - declaration: "ViteCodeCert.Proofs.FsStaticWinProofs.vt08_static_sirv_should_serve_enforced"
+      file: "lean/ViteCodeCert/Proofs/FsStaticWinProofs.lean"
+      description: "CVE-2025-46565: Static sirv shouldServe validates resolved file paths after /. normalization."
+    - declaration: "ViteCodeCert.Proofs.WsSourcemapProofs.vt09_ws_env_transport_fs_enforced"
+      file: "lean/ViteCodeCert/Proofs/WsSourcemapProofs.lean"
+      description: "CVE-2026-39363: DevEnvironment WebSocket transport enforces server.fs and disables client fetchModule."
+    - declaration: "ViteCodeCert.Proofs.WsSourcemapProofs.vt10_sourcemap_traversal_blocked"
+      file: "lean/ViteCodeCert/Proofs/WsSourcemapProofs.lean"
+      description: "CVE-2026-39365: Optimized-deps .map handler and node_modules sourcemap loader reject traversal outside cache/package root."
+    - declaration: "ViteCodeCert.Proofs.RequestHostProofs.vt11_hash_request_target_rejected"
+      file: "lean/ViteCodeCert/Proofs/RequestHostProofs.lean"
+      description: "CVE-2025-32395: HTTP request-target containing '#' fragment is rejected fail-closed (HTTP 400)."
+    - declaration: "ViteCodeCert.Proofs.RequestHostProofs.vt12_host_cors_hmr_token_enforced"
+      file: "lean/ViteCodeCert/Proofs/RequestHostProofs.lean"
+      description: "CVE-2025-24010: Host validation, default CORS origin restriction, and HMR WebSocket token verification block DNS rebinding and cross-origin exfiltration."

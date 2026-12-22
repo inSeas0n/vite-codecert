@@ -1,0 +1,26 @@
+--- a/packages/vite/src/node/server/middlewares/transform.ts
++++ b/packages/vite/src/node/server/middlewares/transform.ts
+@@ -80,10 +80,7 @@
+     wasmRE.test(id) ||
+     wasmInstanceRE.test(id)
+   ) {
+-    return (
+-      checkLoadingAccess(environment, cleanUrl(id)) !== 'allowed' ||
+-      checkLoadingAccess(environment, id) !== 'allowed'
+-    )
++    return checkLoadingAccess(environment, id) !== 'allowed'
+   }
+   return false
+ }
+@@ -339,10 +336,7 @@
+       }
+       if (e?.code === ERR_DENIED_ID) {
+         const id: string = e.id
+-        let servingAccessResult = checkLoadingAccess(environment, cleanUrl(id))
+-        if (servingAccessResult === 'allowed') {
+-          servingAccessResult = checkLoadingAccess(environment, id)
+-        }
++        const servingAccessResult = checkLoadingAccess(environment, id)
+         if (servingAccessResult === 'denied') {
+           respondWithAccessDenied(id, server, res)
+           return true

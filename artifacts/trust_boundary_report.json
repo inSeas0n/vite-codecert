@@ -1,0 +1,270 @@
+{
+  "schema": "vite_codecert_trust_boundary/v1",
+  "ok": true,
+  "passed": true,
+  "verdict": "PASS_TRUST_BOUNDARY",
+  "repo_root": ".",
+  "files_scanned": 61,
+  "anti_goodhart_vendor_excluded": true,
+  "max_tier1_ratio": 0.05,
+  "tier1_spec_loc": 103,
+  "tier2_model_loc": 594,
+  "disjoint_proof_lean_loc": 1624,
+  "verified_lean_loc": 2218,
+  "safe_host_ts_loc": 1622,
+  "safe_host_python_loc": 1523,
+  "safe_host_total_loc": 3145,
+  "project_owned_4strata_loc": 5466,
+  "tier1_project_owned_ratio": 0.018844,
+  "tier1_project_owned_pct": 1.88,
+  "vendored_canon_loc": 2036,
+  "full_5strata_repo_loc": 7502,
+  "full_5strata_tier1_pct": 1.37,
+  "violations": [],
+  "per_file": {
+    "harness/ambient.d.ts": {
+      "stratum": "stratum4_safe_host_ts",
+      "loc": 11
+    },
+    "harness/loader.ts": {
+      "stratum": "stratum4_safe_host_ts",
+      "loc": 284
+    },
+    "harness/run_witness.ts": {
+      "stratum": "stratum4_safe_host_ts",
+      "loc": 482
+    },
+    "harness/test_parity.ts": {
+      "stratum": "stratum4_safe_host_ts",
+      "loc": 467
+    },
+    "harness/vite_mocks.ts": {
+      "stratum": "stratum4_safe_host_ts",
+      "loc": 378
+    },
+    "lean/Challenge.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 111
+    },
+    "lean/EmitGoldenVectors.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 370
+    },
+    "lean/Vendor/ConstellationCoreSingle.lean": {
+      "stratum": "stratum5_vendored_canon",
+      "loc": 2036
+    },
+    "lean/VerifyAxioms.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 131
+    },
+    "lean/ViteCodeCert/BugInjection/All.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 12
+    },
+    "lean/ViteCodeCert/BugInjection/Historical/VT01/Disproof.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 13
+    },
+    "lean/ViteCodeCert/BugInjection/Historical/VT01/NonVacuity.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 11
+    },
+    "lean/ViteCodeCert/BugInjection/Historical/VT01/Witness.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 25
+    },
+    "lean/ViteCodeCert/BugInjection/Historical/VT02/Disproof.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 15
+    },
+    "lean/ViteCodeCert/BugInjection/Historical/VT02/NonVacuity.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 13
+    },
+    "lean/ViteCodeCert/BugInjection/Historical/VT02/Witness.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 24
+    },
+    "lean/ViteCodeCert/BugInjection/Historical/VT03/Disproof.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 12
+    },
+    "lean/ViteCodeCert/BugInjection/Historical/VT03/NonVacuity.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 10
+    },
+    "lean/ViteCodeCert/BugInjection/Historical/VT03/Witness.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 25
+    },
+    "lean/ViteCodeCert/BugInjection/Historical/VT04/Disproof.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 15
+    },
+    "lean/ViteCodeCert/BugInjection/Historical/VT04/NonVacuity.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 7
+    },
+    "lean/ViteCodeCert/BugInjection/Historical/VT04/Witness.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 9
+    },
+    "lean/ViteCodeCert/BugInjection/Historical/VT05/Disproof.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 14
+    },
+    "lean/ViteCodeCert/BugInjection/Historical/VT05/NonVacuity.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 8
+    },
+    "lean/ViteCodeCert/BugInjection/Historical/VT05/Witness.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 21
+    },
+    "lean/ViteCodeCert/BugInjection/Historical/VT06/Disproof.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 13
+    },
+    "lean/ViteCodeCert/BugInjection/Historical/VT06/NonVacuity.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 6
+    },
+    "lean/ViteCodeCert/BugInjection/Historical/VT06/Witness.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 21
+    },
+    "lean/ViteCodeCert/BugInjection/Historical/VT07/Disproof.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 16
+    },
+    "lean/ViteCodeCert/BugInjection/Historical/VT07/NonVacuity.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 8
+    },
+    "lean/ViteCodeCert/BugInjection/Historical/VT07/Witness.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 16
+    },
+    "lean/ViteCodeCert/BugInjection/Historical/VT08/Disproof.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 10
+    },
+    "lean/ViteCodeCert/BugInjection/Historical/VT08/NonVacuity.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 6
+    },
+    "lean/ViteCodeCert/BugInjection/Historical/VT08/Witness.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 14
+    },
+    "lean/ViteCodeCert/BugInjection/Historical/VT09/Disproof.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 10
+    },
+    "lean/ViteCodeCert/BugInjection/Historical/VT09/NonVacuity.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 9
+    },
+    "lean/ViteCodeCert/BugInjection/Historical/VT09/Witness.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 20
+    },
+    "lean/ViteCodeCert/BugInjection/Historical/VT10/Disproof.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 12
+    },
+    "lean/ViteCodeCert/BugInjection/Historical/VT10/NonVacuity.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 8
+    },
+    "lean/ViteCodeCert/BugInjection/Historical/VT10/Witness.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 10
+    },
+    "lean/ViteCodeCert/BugInjection/Historical/VT11/Disproof.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 9
+    },
+    "lean/ViteCodeCert/BugInjection/Historical/VT11/NonVacuity.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 6
+    },
+    "lean/ViteCodeCert/BugInjection/Historical/VT11/Witness.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 6
+    },
+    "lean/ViteCodeCert/BugInjection/Historical/VT12/Disproof.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 16
+    },
+    "lean/ViteCodeCert/BugInjection/Historical/VT12/NonVacuity.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 9
+    },
+    "lean/ViteCodeCert/BugInjection/Historical/VT12/Witness.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 14
+    },
+    "lean/ViteCodeCert/Proofs/FsStaticWinProofs.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 151
+    },
+    "lean/ViteCodeCert/Proofs/MasterSoundness.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 40
+    },
+    "lean/ViteCodeCert/Proofs/RequestHostProofs.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 121
+    },
+    "lean/ViteCodeCert/Proofs/TransformQueryProofs.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 114
+    },
+    "lean/ViteCodeCert/Proofs/WsSourcemapProofs.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 101
+    },
+    "lean/ViteCodeCert/Spec/FsStaticWin.lean": {
+      "stratum": "stratum2_tier2_model",
+      "loc": 208
+    },
+    "lean/ViteCodeCert/Spec/RequestHost.lean": {
+      "stratum": "stratum2_tier2_model",
+      "loc": 190
+    },
+    "lean/ViteCodeCert/Spec/SecuritySpec.lean": {
+      "stratum": "stratum1_tier1_spec",
+      "loc": 103
+    },
+    "lean/ViteCodeCert/Spec/TransformQuery.lean": {
+      "stratum": "stratum2_tier2_model",
+      "loc": 101
+    },
+    "lean/ViteCodeCert/Spec/WsSourcemap.lean": {
+      "stratum": "stratum2_tier2_model",
+      "loc": 95
+    },
+    "lean/ViteCodeCert.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 12
+    },
+    "scripts/audit_live_vite.py": {
+      "stratum": "stratum4_safe_host_python",
+      "loc": 318
+    },
+    "scripts/run_ts_witness.py": {
+      "stratum": "stratum4_safe_host_python",
+      "loc": 101
+    },
+    "scripts/trust_audit.py": {
+      "stratum": "stratum4_safe_host_python",
+      "loc": 751
+    },
+    "tests/test_vite.py": {
+      "stratum": "stratum4_safe_host_python",
+      "loc": 353
+    }
+  }
+}
